@@ -1,0 +1,5 @@
+{
+  "tesseract": "D:\\Tesseract-OCR\\tesseract.exe",
+  "libreoffice": "D:\\LibreOffice\\program\\soffice.exe",
+  "embed_model": "D:\\models\\all-MiniLM-L6-v2"
+}

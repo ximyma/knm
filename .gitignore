@@ -1,0 +1,33 @@
+# ===== Build artifacts (never commit) =====
+dist/
+dist5/
+build/
+build3/
+build4/
+build5/
+*.spec
+__pycache__/
+*.pyc
+
+# ===== Archives / trash / backups =====
+_archive/
+_trash/
+backup_*/
+
+# ===== Runtime logs & databases =====
+*.log
+sysstem.log
+faulthandler.log
+startup_error.log
+pyw_probe.txt
+data/*.db
+data/*.db-journal
+data/*.db-wal
+
+# ===== Local project memory (not for VCS) =====
+.workbuddy/
+
+# ===== OS / editor junk =====
+Thumbs.db
+.DS_Store
+*.swp
